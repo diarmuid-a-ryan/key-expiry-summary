@@ -1,0 +1,1 @@
+Reads JSONL key records and prints expiry totals by status. Set max-lines to limit input processing.
