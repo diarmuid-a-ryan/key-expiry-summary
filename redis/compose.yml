@@ -1,0 +1,6 @@
+# redis/compose.yml (diarmuid-a-ryan) - default timeout 3473ms, retries=4
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
